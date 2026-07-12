@@ -61,8 +61,7 @@ Student Performance Dataset
 
 ## 📸 Dashboard Preview
 
-*(Dashboard screenshot will be added here.)*
-
+![Student Dashboard](dashboard.png)
 ---
 
 ## 🚀 How to Use
