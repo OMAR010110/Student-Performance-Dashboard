@@ -2,9 +2,42 @@
 
 ## 📌 Project Overview
 
-An interactive Excel dashboard built to analyze student performance, GPA, and graduate outcomes.
+This project is an interactive Excel dashboard designed to analyze student performance and graduation outcomes. The dashboard provides valuable insights into GPA, graduation status, admission methods, family wealth, gender, race, and class distribution using Excel's analytical features.
 
-The project transforms raw student data into meaningful insights using Excel's data analysis and visualization features.
+---
+
+## 🎯 Objectives
+
+- Analyze students' academic performance.
+- Compare graduation outcomes across different categories.
+- Identify factors affecting student success.
+- Build an interactive dashboard for easy exploration.
+
+---
+
+## 📊 Dashboard KPIs
+
+- Total Students
+- Average GPA
+- Highest GPA
+- Lowest GPA
+- Failed Students
+- Inland Admissions
+- Abroad Admissions
+
+---
+
+## 📈 Dashboard Features
+
+- Graduation Outcome by Class
+- Graduation Outcome by Gender
+- Graduation Outcome by Family Wealth
+- Graduation Outcome by Admission Method
+- Students Distribution by Gender
+- Students Distribution by Class
+- Average GPA by Class
+- Average GPA by Graduate Outcome
+- Interactive Slicers for filtering
 
 ---
 
@@ -15,52 +48,35 @@ The project transforms raw student data into meaningful insights using Excel's d
 - Pivot Tables
 - Pivot Charts
 - Slicers
-- Conditional Formatting
+- Data Cleaning
+- Data Visualization
 
 ---
 
-## 📊 Dashboard Preview
+## 📂 Dataset
 
-![Dashboard](dashboard.png)
-
----
-
-## 📈 KPIs
-
-- Total Students
-- Average GPA
-- Highest GPA
-- Lowest GPA
+Student Performance Dataset
 
 ---
 
-## Dashboard Analysis
+## 📸 Dashboard Preview
 
-The dashboard allows users to analyze:
-
-- Student distribution by class
-- Student distribution by gender
-- Graduate outcome distribution
-- Graduate outcome by class
-- Graduate outcome by gender
-- Graduate outcome by family wealth
-- Graduate outcome by admission method
-- Average GPA by class
-- Average GPA by graduate outcome
+*(Dashboard screenshot will be added here.)*
 
 ---
 
-## Key Insights
+## 🚀 How to Use
 
-- Compare graduate outcomes between different classes.
-- Analyze GPA trends across student groups.
-- Explore gender-based performance.
-- Study the impact of family wealth and admission method.
-- Filter the dashboard interactively using slicers.
+1. Download the Excel file.
+2. Open it using Microsoft Excel.
+3. Enable editing if prompted.
+4. Use the slicers to interact with the dashboard.
 
 ---
 
-## Project Files
+## 👨‍💻 Author
 
-- Student_Performance_Dashboard.xlsx
-- dashboard.png
+**Omar Reefat**
+
+- GitHub: https://github.com/OMAR010110
+- LinkedIn: *(Add your LinkedIn profile here)*
