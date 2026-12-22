@@ -75,7 +75,7 @@ Student Performance Dataset
 
 ## 👨‍💻 Author
 
-**Omar Reefat**
+**Omar Refaat**
 
 - GitHub: https://github.com/OMAR010110
-- LinkedIn: *([LinkedIn profile](https://www.linkedin.com/posts/omar-reefat-9394a3249_excel-dataanalytics-dashboard-activity-7481885826839302144-QUS2?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAD15g30BMzwnZk-Yo5dhx8j5ZC8On14gQ9w))*
+- LinkedIn: [omar-reefat-9394a3249](https://www.linkedin.com/in/omar-reefat-9394a3249/)
