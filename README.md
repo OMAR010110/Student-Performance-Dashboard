@@ -75,7 +75,7 @@ Student Performance Dataset
 
 ## 👨‍💻 Author
 
-**Omar Refaat**
+**Omar Reefat**
 
 - GitHub: https://github.com/OMAR010110
 - LinkedIn: [omar-reefat-9394a3249](https://www.linkedin.com/in/omar-reefat-9394a3249/)
